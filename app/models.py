@@ -2,12 +2,7 @@ from django.db import models
 from django.conf import settings
 import os, asyncio, dotenv
 from typing import Any
-from github import Github, Auth
-from llama_index.llms.openai import OpenAI
-from llama_index.core.tools import FunctionTool
-from llama_index.core.agent.workflow import FunctionAgent, AgentOutput, ToolCall, ToolCallResult, AgentWorkflow
-from llama_index.core.prompts import RichPromptTemplate
-from llama_index.core.workflow import Context
+
 
 
 class Recipe(models.Model):

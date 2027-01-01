@@ -1,8 +1,5 @@
 from rest_framework import serializers
 from .models import Recipe, RecipeRating
-from github import Github, Auth
-from llama_index.llms.openai import OpenAI
-from llama_index.core.tools import FunctionTool
 
 
 class RecipeSerializer(serializers.ModelSerializer):
