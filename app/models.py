@@ -14,7 +14,7 @@ class Recipe(models.Model):
 
 class RecipeRating(models.Model):
     recipe = models.ForeignKey(
-        Recipe, on_delete=models.CASCADE, related_name="ratings"
+        Recipe, on_delete=models.CASCADE, related_name="rngs"
     )
     user = models.ForeignKey(
         settings.AUTH_USER_MODEL, on_delete=models.CASCADE
